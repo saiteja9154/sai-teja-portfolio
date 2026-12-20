@@ -80,7 +80,7 @@ export const skillsContent = {
 export const technicalSkills = {
   categories: [
     {
-      title: "Programming Languages",
+      title: "Languages",
       skills: [
         { name: "Python", level: 92 },
         { name: "JavaScript", level: 90 },
@@ -88,40 +88,47 @@ export const technicalSkills = {
       ],
     },
     {
-      title: "Frontend Development",
+      title: "Web & Backend",
       skills: [
+        { name: "MERN Stack", level: 85 },
         { name: "React.js", level: 90 },
-        { name: "shadcn/ui", level: 85 },
-        { name: "Tailwind CSS", level: 90 },
-      ],
-    },
-    {
-      title: "Backend & APIs",
-      skills: [
-        { name: "FastAPI", level: 92 },
-        { name: "Flask", level: 90 },
         { name: "Node.js", level: 85 },
         { name: "Express.js", level: 85 },
-        { name: "REST API Design", level: 92 },
-        { name: "RESTful Web Services", level: 90 },
+        { name: "FastAPI", level: 92 },
+        { name: "REST APIs", level: 92 },
       ],
     },
     {
-      title: "Tools & Platforms",
+      title: "Databases",
       skills: [
-        { name: "Git & GitHub", level: 92 },
+        { name: "MongoDB", level: 85 },
+        { name: "PostgreSQL", level: 85 },
+      ],
+    },
+    {
+      title: "AI / ML",
+      skills: [
+        { name: "Machine Learning", level: 80 },
+        { name: "LLMs", level: 80 },
+      ],
+    },
+    {
+      title: "Cloud & Tools",
+      skills: [
         { name: "AWS", level: 85 },
-        { name: "VS Code", level: 92 },
+        { name: "Docker", level: 80 },
+        { name: "Git", level: 92 },
+        { name: "GitHub", level: 92 },
         { name: "Postman", level: 90 },
+        { name: "Figma", level: 80 },
       ],
     },
     {
       title: "Core Competencies",
       skills: [
-        { name: "Agent Orchestration & Workflow Automation", level: 92 },
-        { name: "Object-Oriented Programming (OOP)", level: 92 },
-        { name: "API Integration & Testing", level: 90 },
-        { name: "Database Design & ACID Transactions", level: 90 },
+        { name: "Team Collaboration", level: 90 },
+        { name: "Communication", level: 90 },
+        { name: "Adaptability", level: 90 },
       ],
     },
   ],
@@ -154,31 +161,65 @@ export const internshipsList = [
 // Soft Skills Data
 export const softSkillsList = [
   {
-    name: "Problem Solving",
-    icon: "🧩",
-    desc: "Breaking down complex application logic and software requirements into clean, modular, and maintainable code architecture.",
-  },
-  {
-    name: "System Architecture",
-    icon: "🏗️",
-    desc: "Designing robust application structures with clean separation of concerns, secure data flows, and scalable API endpoints.",
-  },
-  {
     name: "Team Collaboration",
     icon: "🤝",
     desc: "Working in sync with cross-functional teams through proactive communication and streamlined Git/GitHub workflows.",
   },
   {
-    name: "Code Quality & Testing",
-    icon: "🔍",
-    desc: "Writing clean, readable code with rigorous error handling, input validation, and comprehensive Postman & Pytest testing.",
+    name: "Communication",
+    icon: "💬",
+    desc: "Participating clearly in end-to-end project communication, requirements discussion, and collaborative reviews.",
+  },
+  {
+    name: "Adaptability",
+    icon: "🔄",
+    desc: "Picking up new tools, frameworks, and project requirements quickly across changing full-stack environments.",
   },
 ];
 
 export const projects = [
   {
-    id: "pharma-nexus-v2",
+    id: "ai-productivity-platform",
     number: "01",
+    badge: "Featured · MERN Stack",
+    title: "AI Productivity Platform",
+    description:
+      "Developed a full-stack productivity platform for document management, task organization and workflow automation. Implemented React.js interfaces, Node.js/Express.js REST APIs, MongoDB integration and user authentication.",
+    techTags: ["MongoDB", "Express.js", "React.js", "Node.js", "REST APIs"],
+    links: {
+      github: null,
+      demo: null,
+    },
+  },
+  {
+    id: "attendance-management-portal",
+    number: "02",
+    badge: "Featured · C4GT Hub",
+    title: "Attendance Management Portal – C4GT Hub",
+    description:
+      "Contributed to frontend and backend development of an attendance management portal, implementing application features and functionality. Developed responsive dashboards and pages, ensuring a consistent user experience across desktop, tablet, and mobile devices. Worked on API integration, authentication workflows, and UI improvements to support application functionality.",
+    techTags: ["MongoDB", "Express.js", "React.js", "Node.js", "REST APIs"],
+    links: {
+      github: null,
+      demo: null,
+    },
+  },
+  {
+    id: "sql-sense-ai",
+    number: "03",
+    badge: "Featured · Live App",
+    title: "SQL Sense AI: Interactive SQL Learning Assistant",
+    description:
+      "Created an interactive developer assistant that parses database schemas and breaks down query execution logic, improving learner comprehension of SQL concepts. Implemented schema-parsing scripts in Python to convert relational data structures into step-by-step execution guidance for 10+ schema types.",
+    techTags: ["Python", "SQL", "REST APIs", "Schema Parsing", "Git"],
+    links: {
+      github: "https://github.com/saiteja9154",
+      demo: "https://sql-learning-assistant-ai.vercel.app/",
+    },
+  },
+  {
+    id: "pharma-nexus-v2",
+    number: "04",
     badge: "🚀 Full-Stack App",
     title: "Pharma Nexus V2",
     description:
@@ -197,8 +238,21 @@ export const projects = [
     },
   },
   {
+    id: "hireflow-job-portal",
+    number: "05",
+    badge: "🚀 Full-Stack App",
+    title: "HireFlow – Job Portal",
+    description:
+      "Developed a full-stack job portal enabling candidates to search and apply for jobs while allowing recruiters to create and manage job listings, supporting 200+ active listings. Implemented secure authentication, role-based workflows, and application tracking, improving recruiter workflow efficiency by an estimated 35%. Built dynamic job filtering with FastAPI and PostgreSQL, reducing average job-search time.",
+    techTags: ["React", "FastAPI", "PostgreSQL", "Tailwind CSS", "REST APIs", "Role-Based Auth"],
+    links: {
+      github: "https://github.com/saiteja9154/Hireflow-Job-Portal",
+      demo: null,
+    },
+  },
+  {
     id: "clinic-patient-record",
-    number: "02",
+    number: "06",
     badge: "🚀 Full-Stack App",
     title: "Clinic Patient Record System",
     description:
@@ -214,32 +268,6 @@ export const projects = [
     links: {
       github: "https://github.com/saiteja9154",
       demo: null,
-    },
-  },
-  {
-    id: "hireflow-job-portal",
-    number: "03",
-    badge: "🚀 Full-Stack App",
-    title: "HireFlow – Job Portal",
-    description:
-      "Developed a full-stack job portal enabling candidates to search and apply for jobs while allowing recruiters to create and manage job listings, supporting 200+ active listings. Implemented secure authentication, role-based workflows, and application tracking, improving recruiter workflow efficiency by an estimated 35%. Built dynamic job filtering with FastAPI and PostgreSQL, reducing average job-search time.",
-    techTags: ["React", "FastAPI", "PostgreSQL", "Tailwind CSS", "REST APIs", "Role-Based Auth"],
-    links: {
-      github: "https://github.com/saiteja9154/Hireflow-Job-Portal",
-      demo: null,
-    },
-  },
-  {
-    id: "sql-sense-ai",
-    number: "04",
-    badge: "Live App · Interactive Tool",
-    title: "SQL Sense AI: Interactive SQL Learning Assistant",
-    description:
-      "Created an interactive developer assistant that parses database schemas and breaks down query execution logic, improving learner comprehension of SQL concepts. Implemented schema-parsing scripts in Python to convert relational data structures into step-by-step execution guidance for 10+ schema types.",
-    techTags: ["Python", "SQL", "REST APIs", "Schema Parsing", "Git"],
-    links: {
-      github: "https://github.com/saiteja9154",
-      demo: "https://sql-learning-assistant-ai.vercel.app/",
     },
   },
 ];
